@@ -46,16 +46,16 @@ And the apps built alongside it:
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/dashboard.png" alt="Dashboard"><br><b>Dashboard</b> (SUPER+D): tasks, Pomodoro, routine, focus statistics and system health.</td>
+<td width="50%"><img src="docs/screenshots/dashboard.jpg" alt="Dashboard"><br><b>Dashboard</b> (SUPER+D): tasks, Pomodoro, routine, focus statistics and system health.</td>
 <td width="50%"><img src="docs/screenshots/alt-tab.jpg" alt="Alt+Tab switcher"><br><b>Alt+Tab</b> with live previews of every window.</td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/system-map.png" alt="System map"><br><b>System map</b>: every tool on the machine as a board, with features, live status, and what needs what.</td>
-<td><img src="docs/screenshots/night-light.png" alt="Night light settings"><br><b>Night light</b>, with a split-screen preview of your real screen.</td>
+<td><img src="docs/screenshots/system-map.jpg" alt="System map"><br><b>System map</b>: every tool on the machine as a board, with features, live status, and what needs what.</td>
+<td><img src="docs/screenshots/night-light.jpg" alt="Night light settings"><br><b>Night light</b>, with a split-screen preview of your real screen.</td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/uyanixus.png" alt="UYANIXUS"><br><b>UYANIXUS</b>: Claude leads, and the web models join in with an @ mention.</td>
-<td><img src="docs/screenshots/kh-reader.png" alt="Knowledge Hub reader"><br><b>Knowledge Hub</b>: study packs where each claim carries its verified source.</td>
+<td><img src="docs/screenshots/uyanixus.jpg" alt="UYANIXUS"><br><b>UYANIXUS</b>: Claude leads, and the web models join in with an @ mention.</td>
+<td><img src="docs/screenshots/kh-reader.jpg" alt="Knowledge Hub reader"><br><b>Knowledge Hub</b>: study packs where each claim carries its verified source.</td>
 </tr>
 </table>
 
@@ -98,6 +98,13 @@ cd uyanArch
 ```
 
 Each component checks its packages, lists the missing ones with the `pacman` command to install them (it never runs sudo itself), backs up every file it replaces, and can be removed again with its own `./uninstall.sh`.
+
+Set the dark GTK theme once, so the GTK apps match the screenshots:
+
+```sh
+gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3-dark
+gsettings set org.gnome.desktop.interface color-scheme prefer-dark
+```
 
 **Before you log in**, open `~/.config/hypr/monitors.conf` (your screens) and `~/.config/hypr/conf.d/keybinds.conf` (your browser, editor and file manager).
 
